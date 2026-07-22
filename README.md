@@ -2,7 +2,7 @@
 # SCP:SL EPT - Experience & Progression System
 
 An open-source, MySQL-powered experience and leveling plugin for SCP: Secret Laboratory, built on top of LabAPI.  
-
+but im sorry because now this just chinese,but i will add english faster...
 
 ## Features
 - Players earn experience through configurable actions (escapes, kills, etc.)
