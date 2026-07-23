@@ -104,5 +104,5 @@ Database interaction layer – all raw MySQL queries are encapsulated here.
 | `ept setrank <steamid> <title>` | Set a player's title |
 
 ## Roadmap
-- [ ] In-game shop with currency and item purchases
-- [ ] Web dashboard for leaderboards (planned integration)
+- [.] In-game shop with currency and item purchases
+- [.] Web dashboard for leaderboards (planned integration)
